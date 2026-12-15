@@ -8,6 +8,10 @@ Real-time air quality monitoring system built with an ESP32 microcontroller and 
 
 ---
 
+## Architecture diagram
+
+[![Architecture diagram for shankumar7/clean](https://gitdiagram.com/shankumar7/clean/diagram.png)](https://gitdiagram.com/shankumar7/clean)
+
 ## ✨ Features
 
 | Feature | Description |
